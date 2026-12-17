@@ -22,10 +22,10 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@500&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@500&display=swap"></noscript>
 <link href="https://fonts.googleapis.com/css2?family=Martel:wght@900&text=%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Baksa","url":"https://thebaksa.com","logo":"https://thebaksa.com/assets/logo.svg","founder":[{"@type":"Person","name":"Sneha Sharma"},{"@type":"Person","name":"Sid Sharma"}],"address":{"@type":"PostalAddress","addressLocality":"Calgary","addressRegion":"AB","addressCountry":"CA"}}</script>
-<script>window.baksaHi=function(){if(document.getElementById('fhi'))return;var l=document.createElement('link');l.id='fhi';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Martel:wght@400;600;700;900&display=swap';document.head.appendChild(l)};try{var L=localStorage.getItem('baksa-lang');if(location.hash==='#hi')L='hi';if(!L&&/^hi/i.test(navigator.language||''))L='hi';if(L==='hi'){document.documentElement.lang='hi';baksaHi()}}catch(e){}</script>
+<script>document.documentElement.className='js';window.baksaHi=function(){if(document.getElementById('fhi'))return;var l=document.createElement('link');l.id='fhi';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Martel:wght@400;700&display=swap';document.head.appendChild(l)};try{var L=localStorage.getItem('baksa-lang');if(location.hash==='#hi')L='hi';if(!L&&/^hi/i.test(navigator.language||''))L='hi';if(L==='hi'){document.documentElement.lang='hi';baksaHi()}}catch(e){}</script>
 <style>
 :root{--vel:#EAE4D9;--vel2:#D8CFC0;--panel:#F3EDE0;--ink:#3E3228;--body:#5a4a3a;--soft:#6a5846;--indigo:#18222F;--burg:#360909;--gold:#B89768;--gold2:#8e6f43;--gold3:#765a33;--hair:rgba(122,104,85,.34);--key:rgba(184,151,104,.5);
 --fd:'Cormorant Garamond',Georgia,serif;--fb:'EB Garamond',Georgia,serif;--fk:Jost,system-ui,sans-serif;--fh:Martel,'Noto Sans Devanagari',serif;color-scheme:light}
@@ -34,6 +34,7 @@ html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;color:var(--ink);font:18px/1.7 var(--fb);overflow-x:clip;background:var(--vel) url(assets/grain.png);}
 html[lang=hi] body{font-family:var(--fh);font-size:16.5px;line-height:1.85}
 html[lang=hi] .en,html:not([lang=hi]) .hi{display:none!important}
+html:not(.js):has(#hi:target) .en{display:none!important}html:not(.js):has(#hi:target) .hi{display:revert!important}
 img,svg{display:block;max-width:100%}
 img{height:auto}
 p{margin:0 0 1em;max-width:62ch}
@@ -43,6 +44,9 @@ a{color:inherit}
 .w{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4vw,32px)}
 .kick{font:500 13px/1.5 var(--fk);letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
 html[lang=hi] .kick{letter-spacing:0;font:700 15px/1.5 var(--fh);text-transform:none;color:var(--gold3)}
+html[lang=hi] .broc .kick{color:var(--gold)}
+html[lang=hi] .get i{font:700 24px/1 var(--fh)}
+html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
 h1,h2,h3{font-family:var(--fd);font-weight:600;line-height:1.06;margin:0;color:var(--ink);text-wrap:balance}
 html[lang=hi] h1,html[lang=hi] h2,html[lang=hi] h3{font-family:var(--fh);font-weight:700;line-height:1.3}
 h2{font-size:clamp(32px,4.6vw,48px)}
@@ -58,7 +62,7 @@ header.bar .w{display:flex;align-items:center;gap:22px;height:64px}
 .brand img:first-child{height:38px;width:auto}.brand img:last-child{height:32px;width:auto}
 nav.links{display:flex;gap:22px}
 nav.links a{font:500 13px var(--fk);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-decoration:none;padding:12px 0}
-html[lang=hi] nav.links a{font:600 14px var(--fh);letter-spacing:0;text-transform:none}
+html[lang=hi] nav.links a{font:700 14px var(--fh);letter-spacing:0;text-transform:none}
 nav.links a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--hair);border-radius:2px;overflow:hidden;flex:none}
 .lang button{font:500 14px var(--fk);border:0;background:transparent;color:var(--soft);padding:0 12px;height:38px;cursor:pointer}
@@ -67,12 +71,12 @@ nav.links a:hover{color:var(--ink)}
 .lang button{min-width:48px;height:44px}
 .bar .btn{min-height:44px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 24px;border-radius:2px;background:var(--burg);color:#F6EEDF;font:500 14px var(--fk);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;box-shadow:inset 0 0 0 1px var(--gold),2px 4px 15px rgba(62,50,40,.18);border:0;cursor:pointer;transition:background .14s}
-html[lang=hi] .btn{font:600 15px var(--fh);letter-spacing:0;text-transform:none}
+html[lang=hi] .btn{font:700 15px var(--fh);letter-spacing:0;text-transform:none}
 .btn:hover{background:#4d0f0f}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .btn.ghost:hover{background:rgba(62,50,40,.06)}
 .btn svg{width:18px;height:18px;flex:none}
-.bar .btn{min-height:40px;padding:0 16px;font-size:12px}
+.bar .btn{min-height:44px;padding:0 16px;font-size:12px}
 /* hero */
 .hero{padding:clamp(28px,5vw,64px) 0 0;position:relative}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(24px,5vw,72px);align-items:end}
@@ -94,11 +98,11 @@ html[lang=hi] .hero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.25}
 .visit .vl{list-style:none;display:flex;flex-wrap:wrap;gap:6px 0;padding:0;margin:18px 0 0;position:relative}
 .visit .vl li{font:italic 500 19px/1.2 var(--fd);color:var(--ink)}
 .visit .vl li+li:before{content:"✦";font:normal 9px/1 serif;color:var(--gold);margin:0 10px;vertical-align:3px}
-html[lang=hi] .visit .vk,html[lang=hi] .visit .vp{font:600 14px/1.5 var(--fh);letter-spacing:0;text-transform:none}
+html[lang=hi] .visit .vk,html[lang=hi] .visit .vp{font:700 14px/1.5 var(--fh);letter-spacing:0;text-transform:none}
 html[lang=hi] .visit .vd{font:700 26px/1.3 var(--fh)}
 html[lang=hi] .visit .vt{font-size:15.5px}
-html[lang=hi] .visit .vl li{font:600 15px/1.4 var(--fh)}
-html[lang=hi] .cap,html[lang=hi] .note,html[lang=hi] .dl{font-style:normal;font-family:var(--fh);font-size:14.5px}
+html[lang=hi] .visit .vl li{font:700 15px/1.4 var(--fh)}
+html[lang=hi] .cap,html[lang=hi] .note,html[lang=hi] .dl{font-style:normal;font-family:var(--fh);font-size:15px}
 html[lang=hi] .sig{font:700 22px/1.3 var(--fh)}
 .stage{position:relative;margin-top:clamp(28px,4vw,48px)}
 .stage .sky{width:100%;height:auto}
@@ -109,7 +113,7 @@ section{padding:clamp(64px,9vw,104px) 0 0}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .sig{font:italic 500 26px/1.2 var(--fd);color:var(--ink);margin-top:8px}
 .sig small{display:block;font:500 13px/1.6 var(--fk);letter-spacing:.18em;text-transform:uppercase;color:var(--soft);font-style:normal;margin-top:6px}
-html[lang=hi] .sig small{font:600 14px/1.6 var(--fh);letter-spacing:0;text-transform:none}
+html[lang=hi] .sig small{font:700 14px/1.6 var(--fh);letter-spacing:0;text-transform:none}
 /* provenance card */
 .pcard{position:relative;background:#F7F2E7;border:1px solid var(--hair);box-shadow:3px 8px 26px rgba(62,50,40,.16);padding:34px 32px 64px;max-width:460px;margin-left:auto;transform:rotate(1.2deg)}
 .pcard:before{content:"";position:absolute;inset:10px;border:1px solid rgba(184,151,104,.45);pointer-events:none}
@@ -124,12 +128,16 @@ html[lang=hi] .sig small{font:600 14px/1.6 var(--fh);letter-spacing:0;text-trans
 .pcard .no span:last-child{padding-left:12px}
 .tag{display:inline-block;font:500 12px var(--fk);letter-spacing:.16em;text-transform:uppercase;color:var(--vel);background:var(--gold3);padding:4px 10px;margin-bottom:8px}
 .pcard .pn{font:italic 14px/1.4 var(--fb);color:var(--soft);margin:0 0 16px;max-width:none}
-html[lang=hi] .pcard .pn{font:13px/1.5 var(--fh)}
-html[lang=hi] .tag{font:600 13px var(--fh);letter-spacing:0}
+html[lang=hi] .pcard .pn{font:14.5px/1.5 var(--fh)}
+html[lang=hi] .tag{font:700 13px var(--fh);letter-spacing:0}
 .status{margin-top:34px;padding:14px 0 0;border-top:1px solid var(--hair);font-size:17px;color:var(--body);max-width:none}
 .status .orn{color:var(--gold);margin-right:10px;font-size:12px;vertical-align:2px}
 .status b{color:var(--ink)}
 /* crafts */
+.seekhead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center}
+.chest{margin:0}.chest img{width:100%;max-width:440px;margin:0 auto}.chest figcaption{font:italic 15px/1.4 var(--fb);color:var(--soft);text-align:center;margin-top:6px}
+html[lang=hi] .chest figcaption{font:14.5px/1.5 var(--fh)}
+#seek{padding-top:clamp(48px,6vw,72px)}
 .crafts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--hair);margin-top:36px}
 .craft{padding:28px 26px 30px 0;border-bottom:1px solid var(--hair)}
 .craft+.craft{padding-left:26px;border-left:1px solid var(--hair)}
@@ -168,7 +176,7 @@ html[lang=hi] .steps h3{font-size:17px}
 .card .qr{background:var(--vel);padding:6px;width:clamp(104px,17vw,150px)}
 .card .lg{height:clamp(30px,4vw,42px);width:auto;filter:brightness(0) invert(72%) sepia(32%) saturate(480%) hue-rotate(350deg);margin-bottom:10px}
 .card .nm{font:600 clamp(19px,2.4vw,25px)/1.15 var(--fd);color:#F6EEDF}
-.card .rl{font:500 11px/1.7 var(--fk);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:4px 0 10px}
+.card .rl{font:500 12px/1.7 var(--fk);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:4px 0 10px}
 .card .ln{font:15px/1.55 var(--fb);color:#DCD2BF}
 .card .ln b{color:#F6EEDF;font-weight:500}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
@@ -177,15 +185,15 @@ html[lang=hi] .steps h3{font-size:17px}
 .pending:before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--burg)}
 .pending p{margin:0}.pending .pk{font:500 12px/1.5 var(--fk);letter-spacing:.22em;text-transform:uppercase;color:var(--gold3)}
 .pending .pd{font:600 26px/1.15 var(--fd);color:var(--ink);margin:6px 0 10px}
-html[lang=hi] .pending .pk{font:600 14px var(--fh);letter-spacing:0;text-transform:none}html[lang=hi] .pending .pd{font:700 20px/1.4 var(--fh)}
+html[lang=hi] .pending .pk{font:700 14px var(--fh);letter-spacing:0;text-transform:none}html[lang=hi] .pending .pd{font:700 20px/1.4 var(--fh)}
 footer{margin-top:clamp(72px,10vw,112px);border-top:1px solid var(--hair);padding:34px 0 48px}
 footer .w{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
 footer img{height:44px;width:auto}
 footer p{margin:0;font-size:15px;color:var(--soft)}
 footer .fo{font:italic 17px var(--fb);color:var(--body);flex:1 1 300px}
 html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
-@media(max-width:900px){header.bar .w{flex-wrap:wrap;height:auto;padding-top:9px;gap:10px 14px}nav.links{order:9;width:100%;overflow-x:auto;gap:8px;border-top:1px solid var(--hair);scrollbar-width:none}nav.links{justify-content:space-between}nav.links a{flex:none;white-space:nowrap;padding:11px 0;font-size:11px;letter-spacing:.05em}html{scroll-padding-top:124px}.hero .grid,.two,.contact{grid-template-columns:minmax(0,1fr)}.pcard{margin:0 auto}.crafts{grid-template-columns:repeat(2,minmax(0,1fr))}.craft,.craft+.craft{padding:24px 18px 24px 0;border-left:0}.craft:nth-child(even){padding-left:18px;border-left:1px solid var(--hair)}.gets{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps:before{left:22px;right:auto;top:0;bottom:0;width:1px;height:auto}.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;padding:0}.steps li:before{margin:0;grid-row:span 2}.stage .pm{top:-14%}}
-@media(max-width:560px){body{font-size:17px}.brand{gap:8px}.brand img:first-child{height:32px}.brand img:last-child{height:28px}.lang button{padding:0 10px}.pcard{padding:30px 22px 62px;transform:none}.pcard .no{letter-spacing:.14em;flex-wrap:wrap;gap:4px 12px}.pcard .no span:last-child{padding:0}.pcard .place{letter-spacing:.1em}.pcard .sprig{display:none}.status{margin-top:44px}.craft,.craft+.craft,.craft:nth-child(even){display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 16px;padding:22px 0}.craft svg{width:36px;height:36px;grid-row:span 2;margin:4px 0 0}.visit{padding:26px 22px 22px}.visit .vs{width:76px}.bar .btn{padding:0 12px;font-size:11px;letter-spacing:.1em}.stage{margin-left:-18px;margin-right:-18px;overflow:hidden}.stage .sky{width:185%;max-width:none;margin-left:-42%}.stage .pm{width:110px;right:5%;top:-4%}.card{grid-template-columns:92px minmax(0,1fr);aspect-ratio:auto;padding:22px 18px}.card .qr{width:92px;grid-row:auto}.crafts{grid-template-columns:minmax(0,1fr)}.craft:nth-child(even){padding-left:0;border-left:0}.lede{font-size:19px}.btn{width:100%}.bar .btn{width:auto}.cta .btn.ghost{width:100%}}
+@media(max-width:900px){.seekhead{grid-template-columns:minmax(0,1fr)}.chest img{max-width:320px}header.bar .w{flex-wrap:wrap;height:auto;padding-top:9px;gap:10px 14px}nav.links{order:9;width:100%;overflow-x:auto;gap:8px;border-top:1px solid var(--hair);scrollbar-width:none}nav.links{justify-content:space-between}nav.links a{flex:none;white-space:nowrap;min-height:44px;display:flex;align-items:center;font-size:12px;letter-spacing:.04em;padding:0}html[lang=hi] nav.links a{font-size:13px}html{scroll-padding-top:124px}.hero .grid,.two,.contact{grid-template-columns:minmax(0,1fr)}.pcard{margin:0 auto}.crafts{grid-template-columns:repeat(2,minmax(0,1fr))}.craft,.craft+.craft{padding:24px 18px 24px 0;border-left:0}.craft:nth-child(even){padding-left:18px;border-left:1px solid var(--hair)}.gets{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:22px}.steps:before{left:22px;right:auto;top:0;bottom:0;width:1px;height:auto}.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 16px;padding:0}.steps li:before{margin:0;grid-row:span 2}.stage .pm{top:-14%}}
+@media(max-width:560px){body{font-size:17px}.brand{gap:8px}.brand img:first-child{height:32px}.brand img:last-child{height:28px}.lang button{padding:0 10px}.pcard{padding:30px 22px 62px;transform:none}.pcard .no{letter-spacing:.14em;flex-wrap:wrap;gap:4px 12px}.pcard .no span:last-child{padding:0}.pcard .place{letter-spacing:.1em}.pcard .sprig{display:none}.status{margin-top:44px}.craft,.craft+.craft,.craft:nth-child(even){display:grid;grid-template-columns:40px minmax(0,1fr);gap:0 16px;padding:22px 0}.craft svg{width:36px;height:36px;grid-row:span 2;margin:4px 0 0}.visit{padding:26px 22px 22px}.visit .vs{width:76px}.bar .btn{padding:0 12px;font-size:11px;letter-spacing:.1em}.stage{margin-left:-18px;margin-right:-18px;overflow:hidden}.stage .sky{width:185%;max-width:none;margin-left:-42%}.stage .pm{width:110px;right:5%;top:-4%}.card{grid-template-columns:minmax(0,1fr);aspect-ratio:auto;padding:26px 24px;justify-items:start}.card .qr{width:150px}.crafts{grid-template-columns:minmax(0,1fr)}.craft:nth-child(even){padding-left:0;border-left:0}.lede{font-size:19px}.btn{width:100%}.bar .btn{width:auto}.cta .btn.ghost{width:100%}}
 @media(max-width:330px){.brand img:last-child{display:none}}
 @media(max-width:380px){.bar .btn .t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media print{header.bar,.acts,.skip,footer,section:not(#contact),.hero,.broc{display:none!important}body{background:#fff}#contact{padding:0}.card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
@@ -193,16 +201,17 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
 </style>
 </head>
 <body>
+<i id="hi"></i>
 <a class="skip" href="#main"><span class="en">Skip to content</span><span class="hi">सामग्री पर जाएं</span></a>
 <header class="bar"><div class="w">
  <a class="brand" href="#top" aria-label="Baksa"><img src="assets/logo.svg" alt="" width="29" height="38"><img src="assets/wordmark-ink.svg" alt="Baksa" width="61" height="32"></a>
  <nav class="links" aria-label="Sections">
   <a href="#story"><span class="en">Our story</span><span class="hi">हमारी कहानी</span></a>
   <a href="#seek"><span class="en">What we seek</span><span class="hi">हम क्या ढूंढ रहे हैं</span></a>
-  <a href="#terms"><span class="en">Terms</span><span class="hi">शर्तें</span></a>
+  <a href="#terms"><span class="en">What you get</span><span class="hi">आपको क्या मिलेगा</span></a>
   <a href="#steps"><span class="en">How it works</span><span class="hi">कैसे काम करेगा</span></a>
  </nav>
- <div class="lang" role="group" aria-label="Language / भाषा"><button type="button" data-l="en" lang="en">EN</button><button type="button" data-l="hi" lang="hi">हिंदी</button></div>
+ <div class="lang" role="group" aria-label="Language / भाषा"><button type="button" data-l="en" lang="en" aria-pressed="true">EN</button><button type="button" data-l="hi" lang="hi" aria-pressed="false">हिंदी</button></div>
  <a class="btn" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span class="t"><span class="en">Contact</span><span class="hi">संपर्क</span></span></a>
 </div></header>
 
@@ -216,8 +225,8 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
    <p class="lede"><span class="en">Baksa fills one keepsake chest with the work of one Indian region and carries it to homes in Canada. Every piece bears its maker’s name. This December we are in Dharamshala, looking for the makers of our next chest.</span><span class="hi">बक्सा भारत के एक इलाके की चुनी हुई चीज़ों को एक सुंदर संदूक में सजाकर कनाडा के घरों तक पहुँचाता है। हर चीज़ पर उसे बनाने वाले का नाम होता है। इस दिसंबर हम धर्मशाला में अपने अगले बक्से के लिए कारीगर ढूंढ रहे हैं।</span></p>
    <div class="cta"><a class="btn" href="#contact"><span class="en">Meet us in Dharamshala</span><span class="hi">धर्मशाला में मिलिए</span></a><a class="btn ghost" href="#steps"><span class="en">See how it works</span><span class="hi">कैसे काम करेगा</span></a></div>
   </div>
-   <aside class="visit" aria-labelledby="vd">
-   <p class="vk"><span class="en">Visiting</span><span class="hi">मुलाकात</span></p>
+   <aside class="visit" aria-labelledby="vk vd">
+   <p class="vk" id="vk"><span class="en">Visiting</span><span class="hi">मुलाकात</span></p>
    <p class="vd" id="vd"><span class="en">18–21 December 2026</span><span class="hi">18–21 दिसंबर 2026</span></p>
    <p class="vp"><span class="en">Dharamshala · Kangra valley</span><span class="hi">धर्मशाला · कांगड़ा घाटी</span></p>
    <p class="vt"><span class="en">Sneha and Sid Sharma will come to your garden or workshop. Families, single artisans and co-operatives are all welcome.</span><span class="hi">स्नेहा और सिड शर्मा खुद आपके बागान या काम की जगह पर आएंगे। परिवार, अकेले कारीगर, सहकारी समितियाँ, सबका स्वागत है।</span></p>
@@ -265,10 +274,14 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
 </section>
 
 <section id="seek"><div class="w">
+ <div class="seekhead"><div>
  <p class="kick"><span class="en">What we seek</span><span class="hi">हम क्या ढूंढ रहे हैं</span></p>
  <h2><span class="en">Five or six makers from these hills</span><span class="hi">इन पहाड़ों के पाँच-छह कारीगर</span></h2>
  <div class="rule"></div>
  <p class="lede"><span class="en">Few places hold so much in one valley: tea grown beneath the snows of the Dhauladhar, Gaddi wool, Tibetan knots and incense, and Kangra’s painted hills. One piece from each kind of maker below.</span><span class="hi">एक ही घाटी में इतना कुछ बहुत कम जगह मिलता है: धौलाधार की बर्फ़ीली चोटियों के नीचे उगी चाय, गद्दी ऊन, तिब्बती कालीन और धूप, और कांगड़ा की चित्रकला। नीचे हर तरह के कारीगर से हमें एक चीज़ चाहिए।</span></p>
+ </div>
+ <figure class="chest"><img src="assets/chest.svg" width="520" height="430" alt="Line drawing of an open Baksa chest with seven compartments: tea, a wool stole, a small painting, a clay cup, incense, a handmade notebook and the maker card" loading="lazy"><figcaption><span class="en">Seven pieces, seven makers, one region. Illustration.</span><span class="hi">सात चीज़ें, सात कारीगर, एक इलाका। (चित्र)</span></figcaption></figure>
+ </div>
  <div class="crafts">
   <div class="craft"><svg viewBox="0 0 48 48" fill="none" stroke="#8e6f43" stroke-width="1.4" aria-hidden="true"><path d="M24 44V20c0-8 3-13 6-16"/><path d="M30 4c-3 0-4 4-1 5 2 0 3-3 1-5z"/><path d="M24 22c-6-6-13-5-16 0 6 3 11 3 16 0z"/><path d="M24 30c6-6 13-5 16 0-6 3-11 3-16 0z"/></svg><h3><span class="en">Tea gardens</span><span class="hi">चाय बागान</span></h3><p><span class="en">Kangra orthodox black or green tea, whole leaf, in a 100 g tin or pouch. Your garden named.</span><span class="hi">कांगड़ा की ऑर्थोडॉक्स काली या हरी चाय, साबुत पत्ती, 100 ग्राम के डिब्बे या पाउच में। आपके बागान के नाम के साथ।</span></p></div>
   <div class="craft"><svg viewBox="0 0 48 48" fill="none" stroke="#8e6f43" stroke-width="1.4" aria-hidden="true"><path d="M8 6h32M8 42h32"/><path d="M12 6v36M18 6v36M24 6v36M30 6v36M36 6v36" stroke-width=".9" opacity=".7"/><path d="M4 24c4-5 9-6 14-6h12c5 0 10 1 14 6-4 5-9 6-14 6H18c-5 0-10-1-14-6z" fill="#F3EDE0"/><ellipse cx="24" cy="24" rx="5" ry="2.4"/></svg><h3><span class="en">Weavers</span><span class="hi">बुनकर</span></h3><p><span class="en">Gaddi hand-loomed wool, Tibetan hand-knotted wool, or a hand-woven square or stole to line the chest and be kept.</span><span class="hi">गद्दी हथकरघा ऊन, हाथ से गाँठ लगाकर बने तिब्बती ऊनी कालीन या आसन, या हाथ से बुना कोई चौकोर कपड़ा या स्टोल।</span></p></div>
@@ -286,10 +299,10 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
   <p class="kick"><span class="en">What you receive</span><span class="hi">आपको क्या मिलेगा</span></p>
   <h2><span class="en">Clear terms, paid fairly, your name in every chest</span><span class="hi">साफ़ शर्तें, सही दाम, हर बक्से में आपका नाम</span></h2>
   <div class="gets">
-   <div class="get"><i>i</i><div><h3><span class="en">Samples, paid in full</span><span class="hi">सैंपल का पूरा दाम</span></h3><p><span class="en">We pay your price for samples on the spot, by UPI or cash, whether or not they are chosen.</span><span class="hi">सैंपल का पूरा दाम हम उसी समय UPI या नकद देंगे, चाहे सैंपल चुना जाए या नहीं।</span></p></div></div>
-   <div class="get"><i>ii</i><div><h3><span class="en">A written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">About 100 pieces to begin, with price, quantity and date in writing, and an advance before you start.</span><span class="hi">शुरुआत में लगभग 100 पीस, दाम, मात्रा और तारीख लिखित में, और काम शुरू करने से पहले एडवांस।</span></p></div></div>
-   <div class="get"><i>iii</i><div><h3><span class="en">We buy outright</span><span class="hi">हम माल खरीदते हैं</span></h3><p><span class="en">No sale-or-return. The balance is paid in rupees when we collect. When chests sell, we hope to order again.</span><span class="hi">‘बिकेगा तो पैसा’ या ‘न बिका तो माल वापस’, ऐसी कोई शर्त नहीं। बाकी रकम माल उठाते समय रुपयों में। बक्से बिकने पर हम फिर से ऑर्डर देना चाहेंगे।</span></p></div></div>
-   <div class="get"><i>iv</i><div><h3><span class="en">No export work for you</span><span class="hi">निर्यात का काम हमारा</span></h3><p><span class="en">We collect in Dharamshala and Kangra and handle export papers, freight and Canadian customs. You need no export licence.</span><span class="hi">हम धर्मशाला और कांगड़ा से माल उठाएंगे और निर्यात के कागज़, भाड़ा और कनाडा का कस्टम संभालेंगे। आपको निर्यात लाइसेंस की ज़रूरत नहीं।</span></p></div></div>
+   <div class="get"><i aria-hidden="true"><span class="en">i</span><span class="hi">१</span></i><div><h3><span class="en">Samples, paid in full</span><span class="hi">सैंपल का पूरा दाम</span></h3><p><span class="en">We pay your price for samples on the spot, by UPI or cash, whether or not they are chosen.</span><span class="hi">सैंपल का पूरा दाम हम उसी समय UPI या नकद देंगे, चाहे सैंपल चुना जाए या नहीं।</span></p></div></div>
+   <div class="get"><i aria-hidden="true"><span class="en">ii</span><span class="hi">२</span></i><div><h3><span class="en">A written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">About 100 pieces to begin, with price, quantity and date in writing, and an advance before you start.</span><span class="hi">शुरुआत में लगभग 100 पीस, दाम, मात्रा और तारीख लिखित में, और काम शुरू करने से पहले एडवांस।</span></p></div></div>
+   <div class="get"><i aria-hidden="true"><span class="en">iii</span><span class="hi">३</span></i><div><h3><span class="en">We buy outright</span><span class="hi">हम माल खरीदते हैं</span></h3><p><span class="en">No sale-or-return. The balance is paid in rupees when we collect. When chests sell, we hope to order again.</span><span class="hi">‘बिकेगा तो पैसा’ या ‘न बिका तो माल वापस’, ऐसी कोई शर्त नहीं। बाकी रकम माल उठाते समय रुपयों में। बक्से बिकने पर हम फिर से ऑर्डर देना चाहेंगे।</span></p></div></div>
+   <div class="get"><i aria-hidden="true"><span class="en">iv</span><span class="hi">४</span></i><div><h3><span class="en">No export work for you</span><span class="hi">निर्यात का काम हमारा</span></h3><p><span class="en">We collect in Dharamshala and Kangra and handle export papers, freight and Canadian customs. You need no export licence.</span><span class="hi">हम धर्मशाला और कांगड़ा से माल उठाएंगे और निर्यात के कागज़, भाड़ा और कनाडा का कस्टम संभालेंगे। आपको निर्यात लाइसेंस की ज़रूरत नहीं।</span></p></div></div>
   </div>
  </div>
 </div>
@@ -300,7 +313,7 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
  <div class="rule"></div>
  <ol class="steps">
   <li><h3><span class="en">We meet</span><span class="hi">मुलाकात</span></h3><p><span class="en">At your garden or workshop, 18–21 December.</span><span class="hi">आपके बागान या कार्यशाला पर, 18–21 दिसंबर।</span></p></li>
-  <li><h3><span class="en">Paid samples</span><span class="hi">सैंपल</span></h3><p><span class="en">We buy a few pieces, and you share your price for 100 and 300.</span><span class="hi">हम कुछ सैंपल खरीदते हैं, आप 100 और 300 पीस का रेट बताते हैं।</span></p></li>
+  <li><h3><span class="en">Paid samples</span><span class="hi">सैंपल, पूरे दाम पर</span></h3><p><span class="en">We buy a few pieces, and you share your price for 100 and 300.</span><span class="hi">हम कुछ सैंपल खरीदते हैं, आप 100 और 300 पीस का रेट बताते हैं।</span></p></li>
   <li><h3><span class="en">Our answer</span><span class="hi">हमारा जवाब</span></h3><p><span class="en">Yes or no on WhatsApp, after we test the samples in Canada. We will tell you even if it is no.</span><span class="hi">कनाडा में सैंपल जाँचकर व्हाट्सऐप पर हाँ या ना। जवाब ना हो, तब भी ज़रूर बताएंगे।</span></p></li>
   <li><h3><span class="en">Written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">Price, quantity and date agreed, with an advance.</span><span class="hi">दाम, मात्रा और तारीख तय, एडवांस के साथ।</span></p></li>
   <li><h3><span class="en">We collect</span><span class="hi">माल उठाना</span></h3><p><span class="en">We pay the balance and take it from there.</span><span class="hi">बाकी भुगतान और आगे का सारा काम हमारा।</span></p></li>
@@ -319,12 +332,12 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
   <div class="pending" id="pending">
    <p class="pk"><span class="en">Meet us in person</span><span class="hi">हमसे खुद मिलिए</span></p>
    <p class="pd"><span class="en">Dharamshala · 18–21 December 2026</span><span class="hi">धर्मशाला · 18–21 दिसंबर 2026</span></p>
-   <p><span class="en">We are visiting gardens and workshops across the valley. Ask the person who showed you this page for our WhatsApp number, and we will come to you.</span><span class="hi">हम पूरी घाटी के बागानों और कार्यशालाओं में जा रहे हैं। जिसने आपको यह पेज दिखाया, उनसे हमारा व्हाट्सऐप नंबर लीजिए, हम आपके पास आएंगे।</span></p>
+   <p><span class="en">If Sneha or Sid are showing you this page, give them your name and number now and they will message you on WhatsApp. If someone sent you this link, ask them for our number.</span><span class="hi">अगर स्नेहा या सिड आपको यह पेज दिखा रहे हैं, तो अभी उन्हें अपना नाम और नंबर दे दीजिए, वे आपको व्हाट्सऐप करेंगे। अगर किसी ने यह लिंक भेजा है, तो उनसे हमारा नंबर ले लीजिए।</span></p>
   </div>
  </div>
  <div>
   <div class="card" id="card">
-   <img class="qr" src="assets/qr.svg" width="150" height="150" alt="QR code for thebaksa.com">
+   <img class="qr" id="qr" src="assets/qr.svg" width="150" height="150" alt="QR code for thebaksa.com">
    <div>
     <img class="lg" src="assets/logo.svg" alt="" width="42" height="42">
     <div class="nm" lang="en">Sneha &amp; Sid Sharma</div>
@@ -332,7 +345,7 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
     <div class="ln" id="cardlines" lang="en"><b>thebaksa.com</b><br>Calgary, Canada<br>In Dharamshala 18–21 Dec 2026</div>
    </div>
   </div>
-  <p class="dl"><span class="en">Scan the code to open this page. Take a screenshot of the card to keep it.</span><span class="hi">इस पेज को खोलने के लिए कोड स्कैन करें। कार्ड रखने के लिए स्क्रीनशॉट ले लें।</span></p>
+  <p class="dl"><span class="en">Scan with your phone camera to open this page.</span><span class="hi">अपने फ़ोन के कैमरे से स्कैन करें, यह पेज हिंदी में खुलेगा।</span></p>
  </div>
 </div></section>
 </main>
@@ -346,7 +359,7 @@ html[lang=hi] footer .fo{font:15px/1.6 var(--fh)}
 <script>{
  const C={wa:'',waDisplay:'',email:''};
  const root=document.documentElement;
- const set=l=>{root.lang=l;if(l==='hi')window.baksaHi();document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('baksa-lang',l)}catch(e){}};
+ const set=l=>{root.lang=l;if(l==='hi')window.baksaHi();document.getElementById('qr').src=l==='hi'?'assets/qr-hi.svg':'assets/qr.svg';document.title=l==='hi'?'बक्सा · धर्मशाला के कारीगरों के लिए':'Baksa · For the makers of Dharamshala';document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));try{localStorage.setItem('baksa-lang',l)}catch(e){}};
  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
  set(root.lang==='hi'?'hi':'en');
  const acts=document.getElementById('acts');
