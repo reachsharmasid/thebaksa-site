@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thebaksa.com/sitemap.xml
