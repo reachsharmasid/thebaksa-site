@@ -210,19 +210,44 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
 @media(max-width:520px){.bar .btn .t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media(max-width:330px){.brand img:last-child{display:none}}
 @media print{header.bar,.skip,footer,section:not(#contact),.hero,.broc,.bigwa,.meet{display:none!important}body{background:#fff}#contact{padding:0}.card{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* audit 2026-12-18: one type system for controls in both languages */
+:root{--fc:Jost,Martel,'Noto Sans Devanagari',sans-serif}
+.btn,html[lang=hi] .btn{font:500 15px/1.2 var(--fc);letter-spacing:.02em;text-transform:none;font-synthesis:none}
+html[lang=hi] .btn{font-weight:700;letter-spacing:0}
+.bar .btn{font-size:14px}
+nav.links a,html[lang=hi] nav.links a{font:500 14.5px var(--fc);letter-spacing:.01em;text-transform:none;font-synthesis:none}
+html[lang=hi] nav.links a{font-weight:700;letter-spacing:0}
+.lang button{display:inline-flex;align-items:center;justify-content:center;font:500 14px/1 var(--fc);font-synthesis:none}
+.lang button[lang=hi]{font:700 14px/1 var(--fh);padding-top:5px}
+.get i,html[lang=hi] .get i{font:italic 500 32px/1 var(--fd)}
+.status{max-width:64rem}
+html[lang=hi] .card .nm{font:700 24px/1.3 var(--fh)}
+html[lang=hi] .card .rl{font:700 14px/1.7 var(--fh);letter-spacing:0;text-transform:none}
+html[lang=hi] .card .ln .hi{font:14px/1.75 var(--fh)}
+html[lang=hi] footer .fr .hi{font:15px var(--fh)}
+footer a.ml{font-family:var(--fb)}
+.hero:after{background:linear-gradient(0deg,rgba(18,12,8,.86) 0%,rgba(18,12,8,.55) 34%,rgba(18,12,8,.12) 62%,rgba(18,12,8,0) 80%),linear-gradient(90deg,rgba(18,12,8,.62) 0%,rgba(18,12,8,.3) 45%,rgba(18,12,8,0) 68%)}
+.hero .deva{font-size:28px;color:#F0DDB4;text-shadow:0 1px 2px rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.45)}
+.hero .deva:after{background:linear-gradient(90deg,#F0DDB4,rgba(240,221,180,0));box-shadow:0 1px 2px rgba(0,0,0,.4)}
+html[lang=hi] .hero .kick{font-size:17px}
+.hero .kick{color:#EFDDB6;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.hero .lede{text-shadow:0 1px 2px rgba(0,0,0,.45)}
+@media(max-width:900px){nav.links{justify-content:space-between;gap:16px}nav.links a,html[lang=hi] nav.links a{font-size:13.5px}}
+@media(max-width:640px){.pcard .place{font-size:10.5px;letter-spacing:.1em}.visit{justify-self:stretch;min-width:0}nav.links{gap:18px}nav.links a,html[lang=hi] nav.links a{font-size:13px}}
 </style>
 </head>
 <body>
 <header class="bar"><div class="w">
  <a class="brand" href="#top" aria-label="Baksa"><img src="assets/logo.svg" alt="" width="29" height="38"><img src="assets/wordmark-ink.svg" alt="Baksa" width="61" height="32"></a>
  <nav class="links" aria-label="Sections">
-  <a href="#story"><span class="en">Our story</span><span class="hi">हमारी कहानी</span></a>
-  <a href="#seek"><span class="en">What we seek</span><span class="hi">हम क्या ढूंढ रहे हैं</span></a>
-  <a href="#terms"><span class="en">What you get</span><span class="hi">आपको क्या मिलेगा</span></a>
+  <a href="#story"><span class="en">Why Baksa</span><span class="hi">बक्सा क्यों</span></a>
+  <a href="#seek"><span class="en">What we seek</span><span class="hi">हमारी तलाश</span></a>
+  <a href="#terms"><span class="en">Our terms</span><span class="hi">हमारी शर्तें</span></a>
   <a href="#steps"><span class="en">How it works</span><span class="hi">कैसे काम करेगा</span></a>
  </nav>
  <div class="lang" role="group" aria-label="Language / भाषा"><button type="button" data-l="en" lang="en" aria-pressed="true">EN</button><button type="button" data-l="hi" lang="hi" aria-pressed="false">हिंदी</button></div>
- <a class="btn" href="https://wa.me/15488881233?text=Namaste%20Sneha%20and%20Sid%2C%20I%20saw%20thebaksa.com.%20/%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%A1%2C%20%E0%A4%AE%E0%A5%88%E0%A4%82%E0%A4%A8%E0%A5%87%20%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%9C%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A5%A4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="t"><span class="en">WhatsApp</span><span class="hi">व्हाट्सऐप</span></span></a>
+ <a class="btn" href="https://wa.me/15488881233?text=Namaste%20Sneha%20and%20Sid%2C%20I%20saw%20thebaksa.com.%20/%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%A1%2C%20%E0%A4%AE%E0%A5%88%E0%A4%82%E0%A4%A8%E0%A5%87%20%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%9C%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A5%A4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="t"><span class="en">WhatsApp</span><span class="hi">WhatsApp</span></span></a>
 </div></header>
 
 <main id="main">
@@ -237,7 +262,7 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
    <p class="kick"><span class="en">To the makers of Dharamshala</span><span class="hi">धर्मशाला के कारीगरों के लिए</span></p>
    <h1><span class="en"><span class="ln1">Made in the hills.</span> <span class="ln1">Named in every chest.</span></span><span class="hi"><span class="ln1">पहाड़ों में बना।</span> <span class="ln1">हर बक्से में आपका नाम।</span></span></h1>
    <p class="lede"><span class="en">Baksa is a new family business carrying the work of one Indian region at a time to homes in Canada, every piece bearing its maker’s name. This December we are in Dharamshala, choosing the makers for our first chests.</span><span class="hi">बक्सा एक नया पारिवारिक कारोबार है, जो भारत के एक-एक इलाके का काम कनाडा के घरों तक ले जाता है, हर चीज़ पर उसे बनाने वाले का नाम। इस दिसंबर हम धर्मशाला में अपने पहले बक्सों के लिए कारीगर चुन रहे हैं।</span></p>
-   <div class="cta"><a class="btn" href="https://wa.me/15488881233?text=Namaste%20Sneha%20and%20Sid%2C%20I%20saw%20thebaksa.com.%20/%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%A1%2C%20%E0%A4%AE%E0%A5%88%E0%A4%82%E0%A4%A8%E0%A5%87%20%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%9C%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A5%A4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="en">Message us on WhatsApp</span><span class="hi">व्हाट्सऐप पर मैसेज करें</span></a><a class="btn line" href="#steps"><span class="en">How it works</span><span class="hi">कैसे काम करेगा</span></a></div>
+   <div class="cta"><a class="btn" href="https://wa.me/15488881233?text=Namaste%20Sneha%20and%20Sid%2C%20I%20saw%20thebaksa.com.%20/%20%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B9%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%A1%2C%20%E0%A4%AE%E0%A5%88%E0%A4%82%E0%A4%A8%E0%A5%87%20%E0%A4%AC%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%87%E0%A4%9C%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A5%A4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.4-4A8 8 0 1 1 8 18.6z"/></svg><span class="en">Message us on WhatsApp</span><span class="hi">WhatsApp पर मैसेज करें</span></a><a class="btn line" href="#steps"><span class="en">How it works</span><span class="hi">कैसे काम करेगा</span></a></div>
   </div>
   <aside class="visit" aria-labelledby="vk vd">
    <p class="vk" id="vk"><span class="en">Visiting</span><span class="hi">मुलाकात</span></p>
@@ -256,7 +281,7 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
  </div>
  <div class="facts">
   <div class="fact"><b>1</b><span><span class="en">Region in each chest</span><span class="hi">हर बक्से में एक इलाका</span></span></div>
-  <div class="fact"><b>7</b><span><span class="en">Pieces, from about seven makers</span><span class="hi">लगभग सात कारीगरों की सात चीज़ें</span></span></div>
+  <div class="fact"><b>7</b><span><span class="en">Pieces, each with its maker’s name</span><span class="hi">चीज़ें, हर एक पर कारीगर का नाम</span></span></div>
   <div class="fact"><b>100</b><span><span class="en">Pieces in a first order</span><span class="hi">पहले ऑर्डर में पीस</span></span></div>
  </div>
 </div></section>
@@ -266,14 +291,14 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
   <figure class="photo"><img src="assets/photo/chest-1152.webp" srcset="assets/photo/chest-720.webp 720w, assets/photo/chest-1152.webp 1152w" sizes="(max-width:980px) 100vw, 60vw" width="1152" height="864" alt="An open wooden chest with brass corners, lined with burgundy brocade, holding tea, a wool shawl, a small painting, a clay cup, incense, a notebook and a card" loading="lazy"><figcaption><span class="en">A concept image of a Baksa chest. Our first chests are being planned now.</span><span class="hi">बक्सा का एक कल्पना-चित्र। हमारे पहले बक्से अभी तैयार किए जा रहे हैं।</span></figcaption></figure>
   <div>
    <p class="kick"><span class="en">The chest</span><span class="hi">बक्सा</span></p>
-   <h2><span class="en">One region, seven makers, every name on a card</span><span class="hi">एक इलाका, सात कारीगर, हर नाम एक कार्ड पर</span></h2>
+   <h2><span class="en">One region, seven pieces, every maker named</span><span class="hi">एक इलाका, सात चीज़ें, हर कारीगर का नाम</span></h2>
    <div class="rule"></div>
    <p class="muted"><span class="en">Each chest will hold about seven pieces from a single region: tea, cloth, clay, a small painting, a fragrance. Inside the lid, a printed card tells our customers who made each piece, and where.</span><span class="hi">हर बक्से में एक ही इलाके की लगभग सात चीज़ें होंगी: चाय, कपड़ा, मिट्टी का सामान, एक छोटी पेंटिंग, खुशबू। ढक्कन के अंदर एक छपा कार्ड ग्राहकों को बताएगा कि हर चीज़ किसने और कहाँ बनाई।</span></p>
    <div class="pcard" role="figure" aria-label="Sample of the maker card">
     <div class="no" lang="en"><span>Baksa · Dharamshala</span><span>No. 03 / 07</span></div>
     <h3 lang="en">Kangra orthodox tea</h3>
     <p class="by" lang="en">grown and made by</p>
-    <div class="maker"><span class="en">Your garden’s name</span><span class="hi">आपके बागान का नाम</span></div>
+    <div class="maker" lang="en">Your garden’s name</div>
     <p class="place" lang="en">Dharamshala · Himachal Pradesh</p>
     <img class="seal" src="assets/postmark-seal-wax.webp" width="300" height="301" alt="" loading="lazy">
    </div>
@@ -285,8 +310,8 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
 
 <section id="seek"><div class="w">
  <div class="head2">
-  <div><p class="kick"><span class="en">What we seek</span><span class="hi">हम क्या ढूंढ रहे हैं</span></p><h2><span class="en">Five or six makers from these hills</span><span class="hi">इन पहाड़ों के पाँच-छह कारीगर</span></h2></div>
-  <p class="lede"><span class="en">Few valleys hold so much: tea grown beneath the snows of the Dhauladhar, Gaddi wool, Tibetan knots and incense, and Kangra’s painted hills. We are looking for one maker of each.</span><span class="hi">एक घाटी में इतना कुछ बहुत कम मिलता है: धौलाधार की बर्फ़ीली चोटियों के नीचे उगी चाय, गद्दी ऊन, तिब्बती कालीन और धूप, और कांगड़ा की चित्रकला। हमें हर तरह के एक कारीगर की तलाश है।</span></p>
+  <div><p class="kick"><span class="en">What we seek</span><span class="hi">हमारी तलाश</span></p><h2><span class="en">One maker for each craft</span><span class="hi">हर हुनर का एक कारीगर</span></h2></div>
+  <p class="lede"><span class="en">Few valleys hold so much: tea grown beneath the snows of the Dhauladhar, Gaddi wool, Tibetan knots and incense, and Kangra’s painted hills. We hope to choose one maker for each.</span><span class="hi">एक घाटी में इतना कुछ बहुत कम मिलता है: धौलाधार की बर्फ़ीली चोटियों के नीचे उगी चाय, गद्दी ऊन, तिब्बती कालीन और धूप, और कांगड़ा की चित्रकला। हर हुनर के लिए हम एक कारीगर चुनेंगे।</span></p>
  </div>
  <div class="tiles">
   <figure class="tile"><div class="ph"><img src="assets/photo/tea-1152.webp" srcset="assets/photo/tea-640.webp 640w, assets/photo/tea-1152.webp 1152w" sizes="(max-width:640px) 100vw, 50vw" width="1152" height="864" alt="Twisted black tea leaves and fresh green buds on a stoneware dish beside a brass tin" loading="lazy"></div><figcaption><span class="n">01</span><h3><span class="en">Tea gardens</span><span class="hi">चाय बागान</span></h3><p><span class="en">Kangra orthodox black or green tea, whole leaf, in a 100 g tin or pouch, with your garden named.</span><span class="hi">कांगड़ा की ऑर्थोडॉक्स काली या हरी चाय, साबुत पत्ती, 100 ग्राम के डिब्बे या पाउच में, आपके बागान के नाम के साथ।</span></p></figcaption></figure>
@@ -304,13 +329,13 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
  <img src="assets/textile-brocade.webp" alt="" loading="lazy" width="1000" height="466">
  <div class="key"></div>
  <div class="w in">
-  <p class="kick"><span class="en">What you receive</span><span class="hi">आपको क्या मिलेगा</span></p>
+  <p class="kick"><span class="en">Our terms</span><span class="hi">हमारी शर्तें</span></p>
   <h2><span class="en">Clear terms, paid fairly, your name in every chest</span><span class="hi">साफ़ शर्तें, सही दाम, हर बक्से में आपका नाम</span></h2>
   <div class="gets">
-   <div class="get"><i aria-hidden="true"><span class="en">i</span><span class="hi">१</span></i><div><h3><span class="en">Samples, paid in full</span><span class="hi">सैंपल का पूरा दाम</span></h3><p><span class="en">We pay your price for samples on the spot, by UPI or cash, whether or not they are chosen.</span><span class="hi">सैंपल का पूरा दाम हम उसी समय UPI या नकद देंगे, चाहे सैंपल चुना जाए या नहीं।</span></p></div></div>
-   <div class="get"><i aria-hidden="true"><span class="en">ii</span><span class="hi">२</span></i><div><h3><span class="en">A written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">About 100 pieces to begin, with price, quantity and date in writing, and a 30% advance before you start.</span><span class="hi">शुरुआत में लगभग 100 पीस, दाम, मात्रा और तारीख लिखित में, और काम शुरू करने से पहले 30% एडवांस।</span></p></div></div>
-   <div class="get"><i aria-hidden="true"><span class="en">iii</span><span class="hi">३</span></i><div><h3><span class="en">We buy outright</span><span class="hi">हम माल खरीदते हैं</span></h3><p><span class="en">No sale-or-return. The balance is paid in rupees when we collect. When chests sell, we hope to order again.</span><span class="hi">‘बिकेगा तो पैसा’ या ‘न बिका तो माल वापस’, ऐसी कोई शर्त नहीं। बाकी रकम माल उठाते समय रुपयों में। बक्से बिकने पर हम फिर से ऑर्डर देना चाहेंगे।</span></p></div></div>
-   <div class="get"><i aria-hidden="true"><span class="en">iv</span><span class="hi">४</span></i><div><h3><span class="en">No export work for you</span><span class="hi">निर्यात का काम हमारा</span></h3><p><span class="en">We collect in Dharamshala and Kangra and handle export papers, freight and Canadian customs. You need no export licence.</span><span class="hi">हम धर्मशाला और कांगड़ा से माल उठाएंगे और निर्यात के कागज़, भाड़ा और कनाडा का कस्टम संभालेंगे। आपको निर्यात लाइसेंस की ज़रूरत नहीं।</span></p></div></div>
+   <div class="get"><i aria-hidden="true">i</i><div><h3><span class="en">Samples, paid in full</span><span class="hi">सैंपल का पूरा दाम</span></h3><p><span class="en">We pay your price for samples on the spot, by UPI or cash, whether or not they are chosen.</span><span class="hi">सैंपल का पूरा दाम हम उसी समय UPI या नकद देंगे, चाहे सैंपल चुना जाए या नहीं।</span></p></div></div>
+   <div class="get"><i aria-hidden="true">ii</i><div><h3><span class="en">A written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">About 100 pieces to begin, with price, quantity and date in writing, and a 30% advance before you start.</span><span class="hi">शुरुआत में लगभग 100 पीस, दाम, मात्रा और तारीख लिखित में, और काम शुरू करने से पहले 30% एडवांस।</span></p></div></div>
+   <div class="get"><i aria-hidden="true">iii</i><div><h3><span class="en">We buy outright</span><span class="hi">हम माल खरीदते हैं</span></h3><p><span class="en">No sale-or-return. The balance is paid in rupees when we collect. When chests sell, we hope to order again.</span><span class="hi">‘बिकेगा तो पैसा’ या ‘न बिका तो माल वापस’, ऐसी कोई शर्त नहीं। बाकी रकम माल उठाते समय रुपयों में। बक्से बिकने पर हम फिर से ऑर्डर देना चाहेंगे।</span></p></div></div>
+   <div class="get"><i aria-hidden="true">iv</i><div><h3><span class="en">No export work for you</span><span class="hi">निर्यात का काम हमारा</span></h3><p><span class="en">We collect within the Kangra valley and handle export papers, freight and Canadian customs. You need no export licence.</span><span class="hi">हम कांगड़ा घाटी में ही माल उठाएंगे और निर्यात के कागज़, भाड़ा और कनाडा का कस्टम संभालेंगे। आपको निर्यात लाइसेंस की ज़रूरत नहीं।</span></p></div></div>
   </div>
  </div>
 </div>
@@ -322,7 +347,7 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
  <ol class="steps">
   <li><h3><span class="en">We meet</span><span class="hi">मुलाकात</span></h3><p><span class="en">At your garden or workshop, 18–21 December.</span><span class="hi">आपके बागान या कार्यशाला पर, 18–21 दिसंबर।</span></p></li>
   <li><h3><span class="en">Paid samples</span><span class="hi">सैंपल, पूरे दाम पर</span></h3><p><span class="en">We buy a few pieces, and you share your price for 100 and 300.</span><span class="hi">हम कुछ सैंपल खरीदते हैं, आप 100 और 300 पीस का रेट बताते हैं।</span></p></li>
-  <li><h3><span class="en">Our answer</span><span class="hi">हमारा जवाब</span></h3><p><span class="en">Yes or no on WhatsApp, after we test the samples in Canada. We will tell you even if it is no.</span><span class="hi">कनाडा में सैंपल जाँचकर व्हाट्सऐप पर हाँ या ना। जवाब ना हो, तब भी ज़रूर बताएंगे।</span></p></li>
+  <li><h3><span class="en">Our answer</span><span class="hi">हमारा जवाब</span></h3><p><span class="en">Yes or no on WhatsApp, after we test the samples in Canada. We will tell you even if it is no.</span><span class="hi">कनाडा में सैंपल जाँचकर WhatsApp पर हाँ या ना। जवाब ना हो, तब भी ज़रूर बताएंगे।</span></p></li>
   <li><h3><span class="en">Written order</span><span class="hi">लिखित ऑर्डर</span></h3><p><span class="en">Price, quantity and date agreed, with a 30% advance.</span><span class="hi">दाम, मात्रा और तारीख तय, 30% एडवांस के साथ।</span></p></li>
   <li><h3><span class="en">We collect</span><span class="hi">माल उठाना</span></h3><p><span class="en">We pay the balance and take it from there.</span><span class="hi">बाकी भुगतान और आगे का सारा काम हमारा।</span></p></li>
   <li><h3><span class="en">Your name travels</span><span class="hi">आपका नाम कनाडा तक</span></h3><p><span class="en">Your card goes into every chest sold in Canada.</span><span class="hi">कनाडा में बिकने वाले हर बक्से में आपका कार्ड।</span></p></li>
@@ -349,9 +374,9 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
    <img class="qr" id="qr" src="assets/qr.svg" width="150" height="150" alt="QR code for thebaksa.com">
    <div>
     <img class="lg" src="assets/logo.svg" alt="" width="30" height="40">
-    <div class="nm" lang="en">Sneha &amp; Sid Sharma</div>
-    <div class="rl" lang="en">Founders · Baksa</div>
-    <div class="ln" lang="en"><b>WhatsApp +1 548 888 1233</b><br>hello@thebaksa.com<br>thebaksa.com<br>Calgary, Canada<br>In Dharamshala 18–21 Dec 2026</div>
+    <div class="nm"><span class="en">Sneha &amp; Sid Sharma</span><span class="hi">स्नेहा और सिड शर्मा</span></div>
+    <div class="rl"><span class="en">Founders · Baksa</span><span class="hi">संस्थापक · बक्सा</span></div>
+    <div class="ln"><b>WhatsApp +1 548 888 1233</b><br>hello@thebaksa.com<br>thebaksa.com<br><span class="en">Calgary, Canada<br>In Dharamshala 18–21 Dec 2026</span><span class="hi">कैलगरी, कनाडा<br>धर्मशाला में 18–21 दिसंबर 2026</span></div>
    </div>
   </div>
   <p class="dl"><span class="en">Scan with your phone camera to open this page.</span><span class="hi">अपने फ़ोन के कैमरे से स्कैन करें, यह पेज हिंदी में खुलेगा।</span></p>
@@ -362,7 +387,7 @@ html[lang=hi] footer p[lang=en]{font:15px var(--fb)}
 <footer><div class="w">
  <img src="assets/wordmark-ink.svg" alt="Baksa" width="84" height="44" loading="lazy">
  <p class="fo"><span class="en">A family business from Calgary, carrying the work of one Indian region at a time.</span><span class="hi">कैलगरी का एक पारिवारिक कारोबार, जो भारत के एक-एक इलाके का काम कनाडा तक ले जाता है।</span></p>
- <p lang="en">Sneha &amp; Sid Sharma · Calgary, Canada · <a class="ml" href="mailto:hello@thebaksa.com">hello@thebaksa.com</a></p>
+ <p class="fr"><span class="en">Sneha &amp; Sid Sharma · Calgary, Canada</span><span class="hi">स्नेहा और सिड शर्मा · कैलगरी, कनाडा</span> · <a class="ml" href="mailto:hello@thebaksa.com">hello@thebaksa.com</a></p>
 </div></footer>
 
 <script>{
