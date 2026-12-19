@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baksa · India, one region at a time</title>
-<meta name="description" content="Baksa is a keepsake chest of about seven handmade pieces from one Indian region, every piece named for its maker. Coming to Canada in early 2027. Join the first-edition list.">
+<meta name="description" content="Baksa is a keepsake chest of handmade pieces from one Indian region, every piece named for its maker. Shipping worldwide from early 2027. Join the first-edition list.">
 <link rel="canonical" href="https://thebaksa.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thebaksa.com/">
 <meta property="og:title" content="Baksa · India, one region at a time">
-<meta property="og:description" content="A keepsake chest of handmade pieces from one Indian region, every maker named. Coming to Canada in early 2027.">
+<meta property="og:description" content="A keepsake chest of handmade pieces from one Indian region, every maker named. Shipping worldwide from early 2027.">
 <meta property="og:image" content="https://thebaksa.com/assets/og-home.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="An open wooden Baksa chest by a snowy window. India, one region at a time.">
 <meta property="og:site_name" content="Baksa">
-<meta property="og:locale" content="en_CA">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#EAE4D9">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -235,6 +235,22 @@ html[lang=hi] .hero .kick{font-size:17px}
 @media(max-width:640px){.pcard .place{font-size:10.5px;letter-spacing:.1em}.visit{justify-self:stretch;min-width:0}nav.links{gap:18px}nav.links a,html[lang=hi] nav.links a{font-size:13px}}
 
 /* ---------- homepage ---------- */
+.join .opts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}
+.join select{height:46px;border:1px solid var(--hair2,#cbb994);background:#FBF7EF;padding:0 12px;font:16px var(--fb);color:var(--ink);border-radius:2px;width:100%;min-width:0}
+.join select:invalid,.join select.e{color:#8a7864}
+.join select:focus{outline:2px solid var(--gold2);outline-offset:-2px}
+.join .ok{display:flex;gap:10px;align-items:flex-start;margin-top:12px;font:15.5px/1.45 var(--fb);color:var(--body);cursor:pointer}
+.join .ok input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--burg);flex:none}
+.join .ok a{color:inherit}
+.join.dark select{background:rgba(246,238,223,.96);border-color:var(--gold)}
+.join.dark .ok{color:#E9DFCD}
+.join.sent .opts,.join.sent .ok{display:none}
+.gift{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.gift ul{list-style:none;padding:0;margin:0 0 26px}
+.gift li{padding:10px 0;border-bottom:1px solid var(--hair);color:var(--body)}
+.gift li b{color:var(--ink);font-weight:600}
+@media(max-width:820px){.gift{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.join .opts{grid-template-columns:minmax(0,1fr)}header.bar .links a[href="#idea"]{display:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 header.bar .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--gold2)}
@@ -313,7 +329,8 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
  <nav class="links" aria-label="Sections">
   <a href="#idea">The idea</a>
   <a href="#chest">The chest</a>
-  <a href="#edition">Edition 001</a>
+  <a href="#edition">This December</a>
+  <a href="#gifting">Gifting</a>
   <a href="#faq">Questions</a>
  </nav>
  <a class="btn" href="#list">Join the list</a>
@@ -326,14 +343,21 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
   <img src="assets/photo/home-hero-1493.webp" srcset="assets/photo/home-hero-960.webp 960w, assets/photo/home-hero-1493.webp 1493w" sizes="100vw" width="1493" height="640" alt="An open wooden chest lined with burgundy brocade on a small table by a snowy window, a cup of chai beside it" fetchpriority="high">
  </picture>
  <div class="w"><div class="cop">
-  <p class="kick">Coming to Canada · Early 2027</p>
+  <p class="kick">Shipping worldwide · Early 2027</p>
   <h1>India, one region at a time.</h1>
-  <p class="lede">Baksa is a keepsake chest of about seven handmade pieces from a single Indian region, each one named for the person who made it. Our first edition is being gathered now.</p>
+  <p class="lede">Baksa is a keepsake chest of handmade pieces from a single Indian region, each one named for the person who made it, sent from India to homes around the world. Our first edition is being gathered now.</p>
   <form class="join" id="j1" action="https://formsubmit.co/ajax/hello@thebaksa.com" method="post" novalidate>
    <label class="sr" for="j1-e">Email address</label>
    <div class="row"><input id="j1-e" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email address" required><button class="btn" type="submit">Join the list</button></div>
+   <div class="opts">
+    <label class="sr" for="j1-c">Your country</label>
+    <select id="j1-c" name="country" class="ctry"><option value="">Your country</option><option>United States</option><option>Canada</option><option>United Arab Emirates</option><option>Australia</option><option>United Kingdom</option><option>India</option><option>Singapore</option><option>New Zealand</option><option>Germany</option><option>Other</option></select>
+    <label class="sr" for="j1-w">Who it would be for</label>
+    <select id="j1-w" name="for"><option value="">Who it would be for (optional)</option><option>Myself</option><option>A gift</option><option>My company or clients</option><option>A wedding</option><option>A school or community</option><option>A hotel or tour I run</option></select>
+   </div>
+   <label class="ok"><input type="checkbox" name="consent" value="yes"> <span>Yes, email me about Baksa. Unsubscribe any time. <a href="/privacy/">Privacy</a></span></label>
    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <p class="fine" aria-live="polite">Be first to hear when Edition 001 opens. One or two notes a month. Unsubscribe any time.</p>
+   <p class="fine" aria-live="polite">One or two notes a month. Your country helps us choose where to ship first.</p>
   </form>
   <p class="pill"><i aria-hidden="true"></i>Now meeting makers in the Kangra valley</p>
  </div></div>
@@ -355,19 +379,18 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
 
 <section class="chestsec" id="chest"><div class="w">
  <div class="grid">
-  <figure class="photo"><img src="assets/photo/chest-1152.webp" srcset="assets/photo/chest-720.webp 720w, assets/photo/chest-1152.webp 1152w" sizes="(max-width:980px) 100vw, 60vw" width="1152" height="864" alt="An open wooden chest with brass corners, lined with burgundy brocade, holding tea, a wool shawl, a small painting, a clay cup, incense, a notebook and a card" loading="lazy"><figcaption>A concept image. Edition 001 is being made now.</figcaption></figure>
+  <figure class="photo"><img src="assets/photo/chest-1152.webp" srcset="assets/photo/chest-720.webp 720w, assets/photo/chest-1152.webp 1152w" sizes="(max-width:980px) 100vw, 60vw" width="1152" height="864" alt="An open wooden chest with brass corners, lined with burgundy brocade, holding tea, a wool shawl, a small painting, a clay cup, incense, a notebook and a card" loading="lazy"><figcaption>A concept image. The first edition is being made now.</figcaption></figure>
   <div>
    <p class="kick">The chest</p>
    <h2>A region you can hold</h2>
    <div class="rule"></div>
-   <p class="muted">Open the lid and you will find about seven things made in one place, chosen to be used, kept and given.</p>
+   <p class="muted">Open the lid and you will find a handful of things made in one place, chosen to be used, kept and given. Nothing perishable, so a chest can travel to any country.</p>
    <ul class="list">
-    <li><span>01</span>Tea from a named garden</li>
-    <li><span>02</span>A handwoven cloth</li>
-    <li><span>03</span>A small original painting</li>
-    <li><span>04</span>Something shaped in clay</li>
-    <li><span>05</span>A fragrance of the place</li>
-    <li><span>06</span>A card naming every maker</li>
+    <li><span>01</span>A handwoven cloth</li>
+    <li><span>02</span>A small original painting</li>
+    <li><span>03</span>Something shaped in clay</li>
+    <li><span>04</span>Something made in paper, metal or thread</li>
+    <li><span>05</span>A card naming every maker</li>
    </ul>
   </div>
  </div>
@@ -375,12 +398,12 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
 
 <section class="ed" id="edition"><div class="w">
  <div class="head2">
-  <div><p class="kick">Edition 001 · In the making</p><h2>This December, the Kangra valley</h2></div>
-  <p class="lede">Below the snows of the Dhauladhar, in the Himalayan foothills, we are meeting tea gardens, Gaddi weavers, Kangra painters, potters and incense makers. The ones we choose could fill our very first chests.</p>
+  <div><p class="kick">In the field · December 2026</p><h2>This December, the Kangra valley</h2></div>
+  <p class="lede">Below the snows of the Dhauladhar, in the Himalayan foothills, we are meeting Gaddi weavers, Tibetan craftspeople, Kangra painters, potters and tea gardens. The ones we choose could fill one of our first editions.</p>
  </div>
  <div class="tiles">
-  <figure class="tile"><div class="ph"><img src="assets/photo/tea-1152.webp" srcset="assets/photo/tea-640.webp 640w, assets/photo/tea-1152.webp 1152w" sizes="(max-width:640px) 100vw, 50vw" width="1152" height="864" alt="Twisted black tea leaves and fresh green buds on a stoneware dish beside a brass tin" loading="lazy"></div><figcaption><span class="n">The tea</span><h3>Kangra orthodox</h3><p>Whole-leaf black and green tea from the oldest gardens in the Himalayan foothills.</p></figcaption></figure>
-  <figure class="tile"><div class="ph"><img src="assets/photo/wool-1152.webp" srcset="assets/photo/wool-640.webp 640w, assets/photo/wool-1152.webp 1152w" sizes="(max-width:640px) 100vw, 50vw" width="1152" height="864" alt="A folded handwoven cream wool shawl with a rust and indigo border on a wooden bench" loading="lazy"></div><figcaption><span class="n">The cloth</span><h3>Gaddi wool</h3><p>Hand-loomed by the shepherd communities of the Dhauladhar, warm enough for a Canadian winter.</p></figcaption></figure>
+  <figure class="tile"><div class="ph"><img src="assets/photo/tea-1152.webp" srcset="assets/photo/tea-640.webp 640w, assets/photo/tea-1152.webp 1152w" sizes="(max-width:640px) 100vw, 50vw" width="1152" height="864" alt="Twisted black tea leaves and fresh green buds on a stoneware dish beside a brass tin" loading="lazy"></div><figcaption><span class="n">The tea</span><h3>Kangra orthodox</h3><p>Whole-leaf tea from the oldest gardens in the Himalayan foothills. We are tasting it for a possible companion tin; the chest itself stays food-free so it can go anywhere.</p></figcaption></figure>
+  <figure class="tile"><div class="ph"><img src="assets/photo/wool-1152.webp" srcset="assets/photo/wool-640.webp 640w, assets/photo/wool-1152.webp 1152w" sizes="(max-width:640px) 100vw, 50vw" width="1152" height="864" alt="A folded handwoven cream wool shawl with a rust and indigo border on a wooden bench" loading="lazy"></div><figcaption><span class="n">The cloth</span><h3>Gaddi wool</h3><p>Hand-loomed by the shepherd communities of the Dhauladhar, warm enough for any winter.</p></figcaption></figure>
  </div>
 </div></section>
 
@@ -399,37 +422,64 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
  <div class="w in">
   <p class="kick">The first-edition list</p>
   <h2>Be among the first to open the first chest</h2>
-  <p class="lede">Edition 001 will be a small run. People on the list hear first when it opens, and get a few short notes from the road as we choose its makers.</p>
+  <p class="lede">The first edition will be a small run. People on the list hear first when it opens, and get a few short notes from the road as we choose its makers. Tell us your country: the list decides where we ship first.</p>
   <form class="join dark" id="j2" action="https://formsubmit.co/ajax/hello@thebaksa.com" method="post" novalidate>
    <label class="sr" for="j2-e">Email address</label>
    <div class="row"><input id="j2-e" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email address" required><button class="btn" type="submit">Join the list</button></div>
+   <div class="opts">
+    <label class="sr" for="j2-c">Your country</label>
+    <select id="j2-c" name="country" class="ctry"><option value="">Your country</option><option>United States</option><option>Canada</option><option>United Arab Emirates</option><option>Australia</option><option>United Kingdom</option><option>India</option><option>Singapore</option><option>New Zealand</option><option>Germany</option><option>Other</option></select>
+    <label class="sr" for="j2-w">Who it would be for</label>
+    <select id="j2-w" name="for"><option value="">Who it would be for (optional)</option><option>Myself</option><option>A gift</option><option>My company or clients</option><option>A wedding</option><option>A school or community</option><option>A hotel or tour I run</option></select>
+   </div>
+   <label class="ok"><input type="checkbox" name="consent" value="yes"> <span>Yes, email me about Baksa. Unsubscribe any time. <a href="/privacy/">Privacy</a></span></label>
    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-   <p class="fine" aria-live="polite">Be first to hear when Edition 001 opens. One or two notes a month. Unsubscribe any time.</p>
+   <p class="fine" aria-live="polite">One or two notes a month. Your country helps us choose where to ship first.</p>
   </form>
  </div>
 </div>
+
+<section id="gifting"><div class="w">
+ <div class="gift">
+  <div>
+   <p class="kick">Gifting</p>
+   <h2>For teams, clients and wedding guests</h2>
+   <div class="rule"></div>
+   <p class="muted">Baksa is made in small runs, which suits gifts that should feel chosen rather than ordered. From 2027 we plan to make chests in quantity for companies and for weddings in India, and we are taking early enquiries now.</p>
+  </div>
+  <div>
+   <ul>
+    <li><b>Company gifts.</b> Clients, teams and year-end thank-yous.</li>
+    <li><b>Weddings in India.</b> A welcome chest for guests flying in from abroad.</li>
+    <li><b>Hotels and tour hosts.</b> A region to take home, sent to the guest's door.</li>
+   </ul>
+   <a class="btn" href="mailto:hello@thebaksa.com?subject=Baksa%20gifting%20enquiry&amp;body=Who%20it%27s%20for%3A%0AHow%20many%20chests%3A%0AWhen%20you%20need%20them%3A%0AWhere%20they%20go%3A%0A">Enquire about gifting</a>
+  </div>
+ </div>
+</div></section>
 
 <section id="faq"><div class="w">
  <div class="faq">
   <p class="kick">Questions</p>
   <h2>Good to know</h2>
   <div class="rule"></div>
-  <details open><summary>When can I buy one?</summary><p>We plan to open in Canada in early 2027. Everyone on the list hears before anyone else.</p></details>
-  <details><summary>What will it cost?</summary><p>We are setting the price with our makers now, so they are paid properly. We will share it with the list first, before Edition 001 opens.</p></details>
-  <details><summary>Where do you ship?</summary><p>Canada first. If you live elsewhere, join the list anyway and write to us at <a href="mailto:hello@thebaksa.com">hello@thebaksa.com</a>; it helps us decide where to go next.</p></details>
+  <details open><summary>When can I buy one?</summary><p>We plan to open in early 2027. Everyone on the list hears before anyone else.</p></details>
+  <details><summary>What will it cost?</summary><p>We are setting the price with our makers now, so they are paid properly. Prices will be in US dollars, and we will share them with the list first, before the first edition opens.</p></details>
+  <details><summary>Where will you ship?</summary><p>Worldwide, from India. We plan to start with the United States, the UAE, Canada and Australia, with the United Kingdom soon after. Each chest will be packed and sent from India, and we intend to include duties in the price so nothing is due at your door. Live somewhere else? Join the list and choose your country: the list decides where we go next.</p></details>
+  <details><summary>Can I order for a company or a wedding?</summary><p>Yes, that is something we plan to do well. See <a href="#gifting">Gifting</a> above, or write to <a href="mailto:hello@thebaksa.com?subject=Baksa%20gifting%20enquiry">hello@thebaksa.com</a> with how many chests and when.</p></details>
   <details><summary>How are the makers paid?</summary><p>We buy outright: every piece we order is paid for in full, with an advance before work begins. Nothing is taken on consignment, and every maker is named in the chest.</p></details>
-  <details><summary>Who is behind Baksa?</summary><p>Sneha and Sid Sharma, a family in Calgary with roots in India. Write to us any time at <a href="mailto:hello@thebaksa.com">hello@thebaksa.com</a>.</p></details>
+  <details><summary>Who is behind Baksa?</summary><p>Sneha and Sid Sharma, a family in Calgary, Canada, with roots in India. Write to us any time at <a href="mailto:hello@thebaksa.com">hello@thebaksa.com</a>.</p></details>
  </div>
 </div></section>
 </main>
 
 <footer><div class="w">
  <img src="assets/wordmark-ink.svg" alt="Baksa" width="84" height="44" loading="lazy">
- <p class="fo">A family business from Calgary, carrying the work of one Indian region at a time.</p>
+ <p class="fo">A family business from Calgary, carrying the work of one Indian region at a time to the world.</p>
  <div class="fcol">
   <p><a class="ml" href="mailto:hello@thebaksa.com">hello@thebaksa.com</a> · Calgary, Canada</p>
   <p><a class="mk" href="/makers/">For makers in India · <span lang="hi">कारीगरों के लिए</span></a></p>
-  <p class="small">Images on this page are concept renderings. © 2026 Baksa</p>
+  <p class="small">Images on this page are concept renderings. <a href="/privacy/">Privacy</a> · © 2026 Baksa</p>
  </div>
 </div></footer>
 
@@ -438,19 +488,22 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
   const e=f.querySelector('input[type=email]'),m=f.querySelector('.fine'),b=f.querySelector('button');
   const v=(e.value||'').trim();
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){m.className='fine err';m.textContent='Please enter a valid email address.';e.focus();return}
+  if(!f.querySelector('[name=consent]').checked){m.className='fine err';m.textContent='Please tick the box so we can email you.';return}
   if(f.querySelector('.hp').value)return;
   b.disabled=true;b.textContent='Joining…';
   try{
-   const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,_subject:'New Baksa list sign-up',_template:'table',_captcha:'false',form:f.id==='j1'?'top of page':'list section',page:location.href})});
+   const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,country:f.country.value||'(not given)',for:f.for.value||'(not given)',consent:'yes, ticked on '+new Date().toISOString(),_subject:'New Baksa list sign-up'+(f.country.value?' · '+f.country.value:''),_template:'table',_captcha:'false',form:f.id==='j1'?'top of page':'list section',page:location.href})});
    const j=await r.json().catch(()=>({}));
    if(!r.ok||String(j.success)==='false')throw 0;
-   f.classList.add('sent');m.className='fine ok';m.innerHTML='<b>Thank you.</b> You are on the list. We will write when Edition 001 is ready.';
+   f.classList.add('sent');m.className='fine ok';m.innerHTML='<b>Thank you.</b> You are on the list. We will write when the first edition is ready.';
   }catch(x){
    b.disabled=false;b.textContent='Join the list';m.className='fine err';
    m.innerHTML='Sorry, that did not go through. Please email <a href="mailto:hello@thebaksa.com?subject=Add%20me%20to%20the%20Baksa%20list">hello@thebaksa.com</a> and we will add you.';
   }
  };
- document.querySelectorAll('form.join').forEach(f=>f.addEventListener('submit',ev=>{ev.preventDefault();send(f)}));
+ const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'');
+ const g=/^America[/](Toronto|Vancouver|Edmonton|Winnipeg|Halifax|Regina|St_Johns|Moncton|Whitehorse)/.test(tz)?'Canada':/^(America[/](New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Indiana)|Pacific[/]Honolulu)/.test(tz)?'United States':tz==='Asia/Dubai'?'United Arab Emirates':/^Australia[/]/.test(tz)?'Australia':tz==='Europe/London'?'United Kingdom':/^Asia[/](Kolkata|Calcutta)$/.test(tz)?'India':tz==='Asia/Singapore'?'Singapore':tz==='Pacific/Auckland'?'New Zealand':tz==='Europe/Berlin'?'Germany':'';
+ document.querySelectorAll('form.join').forEach(f=>{if(g)f.country.value=g;f.addEventListener('submit',ev=>{ev.preventDefault();send(f)})});
 }</script>
 </body>
 </html>
