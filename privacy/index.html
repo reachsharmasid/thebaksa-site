@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formsubmit.co; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; frame-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy · Baksa</title>
@@ -240,6 +240,7 @@ html[lang=hi] .hero .kick{font-size:17px}
 @media(max-width:520px){.join .opts{grid-template-columns:minmax(0,1fr)}header.bar .links a[href="#idea"]{display:none}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.join .ts:not(:empty){margin-top:12px}
 header.bar .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--gold2)}
 header.bar .btn.ghost:hover{background:rgba(184,151,104,.14)}
 .hh{position:relative;overflow:hidden;background:#d9cdb9}
@@ -306,7 +307,7 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
  .list{grid-template-columns:minmax(0,1fr)}
  footer .fcol{justify-items:start;text-align:left}
 }
-@media(max-width:520px){.join{display:flex;flex-direction:column}.join .row{display:contents}.join .row input{order:1}.join .opts{order:2}.join .ok{order:3}.join .row .btn{order:4;margin-top:14px}.join .fine{order:5}.join .hp{order:6}.join .row{flex-direction:column;box-shadow:none}.join input{flex:none;width:100%;border-right:1px solid var(--gold2);border-radius:2px}.join .btn{border-radius:2px;margin-top:10px;width:100%}.bar .btn{padding:0 14px}}
+@media(max-width:520px){.join{display:flex;flex-direction:column}.join .row{display:contents}.join .row input{order:1}.join .opts{order:2}.join .ok{order:3}.join .row .btn{order:4;margin-top:14px}.join .ts{order:5}.join .fine{order:6}.join .hp{order:7}.join .row{flex-direction:column;box-shadow:none}.join input{flex:none;width:100%;border-right:1px solid var(--gold2);border-radius:2px}.join .btn{border-radius:2px;margin-top:10px;width:100%}.bar .btn{padding:0 14px}}
 
 .legal{max-width:720px}.legal h2{font-size:clamp(26px,3vw,34px);margin:40px 0 10px}.legal p,.legal li{color:var(--body)}.legal ul{padding-left:20px}
 </style>
