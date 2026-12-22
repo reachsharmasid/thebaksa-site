@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-COaT3c0i+6323lBXe5he9wo4JhTInZr3WXgqI08rfx4='; frame-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-BvJi6CJVl0DXC7fF7YA0G6wSPZZAPCaUIv1fq4BLeZo='; frame-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baksa · Links</title>
@@ -70,6 +70,6 @@ footer p{margin:6px 0}
  <p><a class="mk" href="/makers/">For makers in India · <span lang="hi">कारीगरों के लिए</span></a></p>
  <p>Baksa · Calgary, Canada · <a href="/privacy/">Privacy</a></p>
 </footer>
-<script>(()=>{const f=new URLSearchParams(location.search).get('from');if(!/^(ig|tt|yt|fb)$/.test(f||''))return;document.querySelectorAll('a[href*="from=links"]').forEach(a=>a.href=a.getAttribute('href').replace('from=links','from='+f))})()</script>
+<script>(()=>{const f=new URLSearchParams(location.search).get('from');if(!/^(ig|tt|yt|fb|pin|qr|email)$/.test(f||''))return;document.querySelectorAll('a[href*="from=links"]').forEach(a=>a.href=a.getAttribute('href').replace('from=links','from='+f))})()</script>
 </body>
 </html>
