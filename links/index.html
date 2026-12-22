@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'none'; frame-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-COaT3c0i+6323lBXe5he9wo4JhTInZr3WXgqI08rfx4='; frame-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baksa · Links</title>
@@ -61,7 +61,7 @@ footer p{margin:6px 0}
  <a class="crest" href="/" aria-label="Baksa, home"><img class="l" src="/assets/logo.svg" alt="" width="52" height="69"><img class="w" src="/assets/wordmark-ink.svg" alt="Baksa" width="120" height="63"></a>
  <p class="bio">Handmade keepsakes from one Indian region.<br>Every maker, named.<i>Arriving 2027</i></p>
  <div class="rule"></div>
- <section><h2 class="kick">Baksa</h2><ul><li><a class="lk pr" href="/#list"><span class="t">Join the first-edition list</span><span class="d">Hear first when the first chest opens</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/#idea"><span class="t">The idea</span><span class="d">One region, one chest, every maker named</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/#edition"><span class="t">In the Kangra valley</span><span class="d">Meeting makers for an early edition</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/#gifting"><span class="t">Gifting enquiries</span><span class="d">Teams, clients, weddings and hotels</span><span class="ar" aria-hidden="true">&rarr;</span></a></li></ul></section>
+ <section><h2 class="kick">Baksa</h2><ul><li><a class="lk pr" href="/?from=links#list"><span class="t">Join the first-edition list</span><span class="d">Hear first when the first chest opens</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/?from=links#idea"><span class="t">The idea</span><span class="d">One region, one chest, every maker named</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/?from=links#edition"><span class="t">In the Kangra valley</span><span class="d">Meeting makers for an early edition</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="/?from=links#gifting"><span class="t">Gifting enquiries</span><span class="d">Teams, clients, weddings and hotels</span><span class="ar" aria-hidden="true">&rarr;</span></a></li></ul></section>
  
  <section><h2 class="kick">Follow along</h2><ul><li><a class="lk" href="https://www.instagram.com/thebaksacompany/" rel="noopener" target="_blank"><span class="t">Instagram</span><span class="d">@thebaksacompany</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="https://www.tiktok.com/@thebaksacompany" rel="noopener" target="_blank"><span class="t">TikTok</span><span class="d">@thebaksacompany</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="https://www.youtube.com/@thebaksacompany" rel="noopener" target="_blank"><span class="t">YouTube</span><span class="d">@thebaksacompany</span><span class="ar" aria-hidden="true">&rarr;</span></a></li><li><a class="lk" href="https://www.facebook.com/thebaksacompany" rel="noopener" target="_blank"><span class="t">Facebook</span><span class="d">The Baksa Company</span><span class="ar" aria-hidden="true">&rarr;</span></a></li></ul></section>
  <section><h2 class="kick">Correspondence</h2><ul><li><a class="lk" href="mailto:hello@thebaksa.com"><span class="t">Write to us</span><span class="d">hello@thebaksa.com</span><span class="ar" aria-hidden="true">&rarr;</span></a></li></ul></section>
@@ -70,5 +70,6 @@ footer p{margin:6px 0}
  <p><a class="mk" href="/makers/">For makers in India · <span lang="hi">कारीगरों के लिए</span></a></p>
  <p>Baksa · Calgary, Canada · <a href="/privacy/">Privacy</a></p>
 </footer>
+<script>(()=>{const f=new URLSearchParams(location.search).get('from');if(!/^(ig|tt|yt|fb)$/.test(f||''))return;document.querySelectorAll('a[href*="from=links"]').forEach(a=>a.href=a.getAttribute('href').replace('from=links','from='+f))})()</script>
 </body>
 </html>
