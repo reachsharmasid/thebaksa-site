@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/9aHX9aLESJ+CAW7/jU/q/nDraCdJ+CZOXjCM4LvmZg=' 'sha256-AUV4wEjXbo/VPtyri9S3TAMUucc/s9R317TM2gL58T8=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://baksa-signup.reachsharmasid.workers.dev https://formsubmit.co; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/9aHX9aLESJ+CAW7/jU/q/nDraCdJ+CZOXjCM4LvmZg=' 'sha256-UQybtwmPVKNwW7HPTuzrYt2gV53+a01kM7J3P7wlVxw=' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://baksa-signup.reachsharmasid.workers.dev; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Baksa · India, one region at a time</title>
@@ -492,7 +492,9 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
 </div></footer>
 
 <script>{
- const EP='https://baksa-signup.reachsharmasid.workers.dev',NT='https://formsubmit.co/ajax/6c67d8ff14b9883699b3a6b2923dd6bb',W=new Map();
+ const EP='https://baksa-signup.reachsharmasid.workers.dev',W=new Map();
+ // Where the visitor came from, only if the link they followed was labelled (utm_source and so on).
+ const q=new URLSearchParams(location.search),SRC=['utm_source','utm_medium','utm_campaign'].map(k=>q.get(k)).filter(Boolean).join(' / ').slice(0,120);
  const tsRender=()=>document.querySelectorAll('form.join').forEach(f=>{if(!W.has(f))W.set(f,turnstile.render(f.querySelector('.ts'),{sitekey:'0x4AAAAAAG4Z4c_2D6S8prTH',action:'signup',appearance:'interaction-only',theme:'light','refresh-expired':'auto'}))});
  const token=async f=>{for(let i=0;i<40;i++){const t=window.turnstile&&W.has(f)&&turnstile.getResponse(W.get(f));if(t)return t;await new Promise(r=>setTimeout(r,250))}return ''};
  const tsReset=f=>{try{window.turnstile&&W.has(f)&&turnstile.reset(W.get(f))}catch(x){}};
@@ -508,11 +510,10 @@ footer .mk span{font-family:'Noto Sans Devanagari','Kohinoor Devanagari','Devana
   b.disabled=true;b.textContent='Joining…';
   try{
    const t=await token(f);if(!t){b.disabled=false;b.textContent='Join the list';m.className='fine err';m.textContent='Please complete the quick check below, then press Join the list again.';return}
-   const r=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({_honey:hp,email:v,country:f.country.value,for:f.for.value,consent:true,token:t,form:f.id})});
+   const r=await fetch(EP,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({_honey:hp,email:v,country:f.country.value,for:f.for.value,consent:true,token:t,form:f.id,source:SRC})});
    const j=await r.json().catch(()=>({}));
    if(!r.ok||!j.ok){tsReset(f);throw 0}
    tsDone(f);
-   await fetch(NT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({email:v,country:f.country.value,for:f.for.value||'(not given)',consent:'yes, ticked on '+new Date().toISOString(),form:f.id==='j1'?'top of page':'list section',_subject:'Verified Baksa sign-up · '+f.country.value,_template:'table',_captcha:'false'})}).catch(()=>0);
    f.classList.add('sent');m.className='fine ok';m.innerHTML='<b>Thank you.</b> You are on the list. We will write when the first edition is ready.';
   }catch(x){
    tsReset(f);b.disabled=false;b.textContent='Join the list';m.className='fine err';
